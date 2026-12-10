@@ -2,10 +2,10 @@
   "apk": {
     "version": "10.0.5",
     "link": "https://raw.githubusercontent.com/ZeroEngine123/Esp-Project-Handler/main/BelieveEsp-10.0.5-Production.apk",
-    "message": "New update available! Please update to version 10.0.5."
+    "message": "Update available! Get the latest version 10.0.5"
   },
   "login_message": {
-    "enabled": false,
-    "message": ""
+    "enabled": true,
+    "message": "BelieveEsp is under maintenance from 1:00 AM to 5:00 AM IST To Add BGMI AIR support.\n\nWe'll be back online at 5:00 AM.\n\nThank you for your patience!"
   }
 }
