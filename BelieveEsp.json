@@ -1,8 +1,8 @@
 {
   "apk": {
-    "version": "10.0.5",
+    "version": "10.0.7",
     "link": "https://raw.githubusercontent.com/ZeroEngine123/Esp-Project-Handler/main/BelieveEsp-10.0.5-Production.apk",
-    "message": "Update available! Get the latest version 10.0.5"
+    "message": "Update available! Get the latest version 10.0.7"
   },
   "login_message": {
     "enabled": false,
